@@ -22,7 +22,7 @@ It only listens to the game's traffic. It never touches the game.
 ## Know what's coming
 
 <div align="center">
-<img src="img/fight.gif" alt="A real pull on Ultimate Berk: the boss bar, a Wave of Fury warning counting down, and the meter" width="920">
+<img src="img/fight.webp" alt="A real pull on Ultimate Berk: the boss bar, a Wave of Fury warning counting down, and the meter" width="920">
 </div>
 
 <img src="img/warnings.jpg" alt="Boss warnings for Abyssal Wings Ketu: what it casts, what to do, and how it's announced" width="100%">
@@ -35,7 +35,7 @@ It only listens to the game's traffic. It never touches the game.
 ## Make it yours
 
 <div align="center">
-<img src="img/looks.gif" alt="Animated looks for your row in the meter" width="540">
+<img src="img/looks.webp" alt="Animated looks for your row in the meter" width="540">
 </div>
 
 - **28 animated looks for your row,** including six drawn from the game's big fights (Ludra's eye opening, Berk's Wave of Fury, Siliator's chakrams) and one for every class.
@@ -53,7 +53,7 @@ It only listens to the game's traffic. It never touches the game.
 - **What stood out,** found for you: the mechanic that hurt most, your best on this boss, and what killed people.
 - **A picture of the report** to paste into chat, with or without names.
 
-<img src="img/replay.gif" alt="The replay playing: the arena from above with everyone moving, the boss's casts, a timeline of every skill, and what happened" width="100%">
+<img src="img/replay.webp" alt="The replay playing: the arena from above with everyone moving, the boss's casts, a timeline of every skill, and what happened" width="100%">
 
 - **Watch the replay** from above: where everyone stood, every boss cast, everyone's buffs and debuffs, and a timeline of every skill used. Jump to any death or big skill, slow it down, or loop the seconds where things went wrong.
 
